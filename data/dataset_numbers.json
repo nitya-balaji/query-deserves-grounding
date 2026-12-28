@@ -1,0 +1,134 @@
+{
+  "conversations": 2113,
+  "unusable_runs": 0,
+  "conflicting_runs": 9,
+  "prompts": 1795,
+  "prompts_used": 1788,
+  "search_prompts": 912,
+  "search_rate": 0.5100671140939598,
+  "search_rate_by_info_need": {
+    "current_or_local": 0.7842809364548495,
+    "self_contained": 0.12947189097103917,
+    "specific_facts": 0.6086235489220564
+  },
+  "search_rate_by_task_type": {
+    "argument_or_summary_generation": 0.6404494382022472,
+    "asking_about_the_model": 0.48936170212765956,
+    "computer_programming": 0.5212765957446809,
+    "cooking_and_recipes": 0.6666666666666666,
+    "creative_ideation": 0.2111111111111111,
+    "data_analysis": 0.5789473684210527,
+    "edit_or_critique_provided_text": 0.4,
+    "games_and_role_play": 0.31313131313131315,
+    "greetings_and_chitchat": 0.5227272727272727,
+    "health_fitness_beauty_or_self_care": 0.7894736842105263,
+    "how_to_advice": 0.7333333333333333,
+    "mathematical_calculation": 0.4891304347826087,
+    "personal_writing_or_communication": 0.1,
+    "purchasable_products": 0.98989898989899,
+    "relationships_and_personal_reflection": 0.5684210526315789,
+    "specific_info": 0.6161616161616161,
+    "translation": 0.20212765957446807,
+    "tutoring_or_teaching": 0.6111111111111112,
+    "write_fiction": 0.21
+  },
+  "search_rate_by_length": {
+    "long": 0.611965811965812,
+    "medium": 0.49356913183279744,
+    "short": 0.42512908777969016
+  },
+  "label_consistency": {
+    "prompts_with_repeats": 159,
+    "unanimous_rate": 0.9685534591194969,
+    "pairwise_agreement": 0.9790356394129979,
+    "by_info_need": {
+      "current_or_local": {
+        "prompts_with_repeats": 53,
+        "unanimous_rate": 0.9622641509433962,
+        "pairwise_agreement": 0.9748427672955975
+      },
+      "self_contained": {
+        "prompts_with_repeats": 53,
+        "unanimous_rate": 0.9622641509433962,
+        "pairwise_agreement": 0.9748427672955975
+      },
+      "specific_facts": {
+        "prompts_with_repeats": 53,
+        "unanimous_rate": 0.9811320754716981,
+        "pairwise_agreement": 0.9874213836477987
+      }
+    }
+  },
+  "folds": {
+    "0": {
+      "dev": {
+        "prompts": 174,
+        "search_rate": 0.4828
+      },
+      "test": {
+        "prompts": 353,
+        "search_rate": 0.5156
+      },
+      "train": {
+        "prompts": 1261,
+        "search_rate": 0.5123
+      }
+    },
+    "1": {
+      "dev": {
+        "prompts": 174,
+        "search_rate": 0.4885
+      },
+      "test": {
+        "prompts": 359,
+        "search_rate": 0.5097
+      },
+      "train": {
+        "prompts": 1255,
+        "search_rate": 0.5131
+      }
+    },
+    "2": {
+      "dev": {
+        "prompts": 173,
+        "search_rate": 0.4913
+      },
+      "test": {
+        "prompts": 362,
+        "search_rate": 0.5083
+      },
+      "train": {
+        "prompts": 1253,
+        "search_rate": 0.5132
+      }
+    },
+    "3": {
+      "dev": {
+        "prompts": 179,
+        "search_rate": 0.5196
+      },
+      "test": {
+        "prompts": 348,
+        "search_rate": 0.5172
+      },
+      "train": {
+        "prompts": 1261,
+        "search_rate": 0.5067
+      }
+    },
+    "4": {
+      "dev": {
+        "prompts": 179,
+        "search_rate": 0.4972
+      },
+      "test": {
+        "prompts": 366,
+        "search_rate": 0.5
+      },
+      "train": {
+        "prompts": 1243,
+        "search_rate": 0.5149
+      }
+    }
+  }
+}

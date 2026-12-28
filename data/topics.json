@@ -1,0 +1,35 @@
+{
+  "source": "tucnguyen/ShareChat (chatgpt), topic column, English only",
+  "conversations": 59444,
+  "taskTypeCounts": {
+    "specific_info": 23607,
+    "computer_programming": 5041,
+    "mathematical_calculation": 4533,
+    "other": 3690,
+    "tutoring_or_teaching": 3328,
+    "argument_or_summary_generation": 3168,
+    "write_fiction": 2824,
+    "create_an_image": 1692,
+    "data_analysis": 1275,
+    "edit_or_critique_provided_text": 1274,
+    "how_to_advice": 1232,
+    "relationships_and_personal_reflection": 1192,
+    "greetings_and_chitchat": 1124,
+    "health_fitness_beauty_or_self_care": 1036,
+    "unclear": 699,
+    "analyze_an_image": 657,
+    "personal_writing_or_communication": 577,
+    "purchasable_products": 546,
+    "asking_about_the_model": 458,
+    "games_and_role_play": 433,
+    "cooking_and_recipes": 314,
+    "creative_ideation": 264,
+    "translation": 173,
+    "generate_or_retrieve_other_media": 95
+  },
+  "droppedLabels": {
+    "distinctLabels": 161,
+    "conversations": 212,
+    "rule": "fewer than 50 conversations or not a snake_case label"
+  }
+}

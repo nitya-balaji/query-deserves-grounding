@@ -1,0 +1,10 @@
+{
+  "source": "PLACEHOLDER for the smoke test only - replace with qdg/data/topics.json from sharechat_topics.py",
+  "categories": {
+    "Travel": [{"topic": "trip planning", "count": 1}],
+    "Technology": [{"topic": "smartphones", "count": 1}],
+    "Health & Fitness": [{"topic": "workout routines", "count": 1}],
+    "Finance": [{"topic": "personal budgeting", "count": 1}],
+    "Education": [{"topic": "studying for exams", "count": 1}]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "prompts_with_repeats": 159,
+  "unanimous_rate": 0.9685534591194969,
+  "pairwise_agreement": 0.9790356394129979,
+  "unstable_prompt_ids": [
+    "g0089-1",
+    "g0132-4",
+    "g0136-1",
+    "g0265-0",
+    "g0346-0"
+  ],
+  "by_info_need": {
+    "current_or_local": {
+      "prompts_with_repeats": 53,
+      "unanimous_rate": 0.9622641509433962,
+      "pairwise_agreement": 0.9748427672955975
+    },
+    "self_contained": {
+      "prompts_with_repeats": 53,
+      "unanimous_rate": 0.9622641509433962,
+      "pairwise_agreement": 0.9748427672955975
+    },
+    "specific_facts": {
+      "prompts_with_repeats": 53,
+      "unanimous_rate": 0.9811320754716981,
+      "pairwise_agreement": 0.9874213836477987
+    }
+  }
+}

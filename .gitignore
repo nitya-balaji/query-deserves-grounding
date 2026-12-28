@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+# Raw scraper output (large, regenerable). Labels/splits in data/ are tracked.
+results/
+*.json.tmp
